@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Your honey order</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&family=Bitter:wght@900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="thanks.js"></script>
+</head>
+<body>
+  <header><h1>Local <span>Honey</span></h1></header>
+  <main class="narrow">
+    <section aria-live="polite">
+      <h2 id="title">Checking your order…</h2>
+      <p id="detail"></p>
+      <div id="receipt" hidden>
+        <p class="code-label">Order code</p>
+        <p class="code" id="code"></p>
+        <p id="items"></p>
+        <p class="pickup"><strong>Pickup only.</strong> <span id="pickup"></span></p>
+        <p>Save a screenshot of this page and show your order code at pickup.</p>
+        <p id="contact" hidden></p>
+      </div>
+      <p><a href="/">Back to the order page</a></p>
+    </section>
+  </main>
+</body>
+</html>
